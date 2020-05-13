@@ -7,4 +7,4 @@
 - Magnus Hansson for ideas, testing and writing this nice manual.
 - Borjana Konstantinowa for her patience with me.
 
-Andreas Schumm (gh0stless) Coswig, 2020
+Andreas Schumm (gh0stless) Coswig, Saxson in Spring 2020
