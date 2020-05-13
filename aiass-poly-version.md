@@ -1,3 +1,5 @@
+## introduction
+
 Since the SID-chip has three oscillators, it is possible to use it in Poly mode (Paraphonic to be exact, because all oscillators go through the same filter) and be able to play three simultaneous notes.
 
 To use SIDBlaster in Poly mode, load the AIASS Poly instrument in Ableton Live.
