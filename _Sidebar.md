@@ -1,3 +1,2 @@
-* Home
-* [Hardware installation](../wiki/Hardware-installation)
-* Home
+* [Home](home)
+* [Hardware installation](SIDBlaster-USB-Tic-Tac-design-hardware-installation)
