@@ -1,3 +1,7 @@
+## introduction
+
+This manual describes how to use the SIDBlaster-USB Tic Tac design. Of course you can also use the original design or your own. There is 100% compatibility.
+
 ## Hardware installation
 ### SID-chip installation
 
