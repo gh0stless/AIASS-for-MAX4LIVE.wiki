@@ -1,3 +1,3 @@
 * Home
-* [Hardware installation](../Hardware-installation)
+* [Hardware installation](../wiki/Hardware-installation)
 * Home
