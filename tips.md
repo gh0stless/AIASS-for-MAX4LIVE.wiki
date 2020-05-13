@@ -1,4 +1,3 @@
-# Tips
 - Add as many LFO’s as you want to SIDBlaster with Midi LFO’s.
 
     - Download MAX for Live Essentials from Ableton's webpage. After installing the package, the Midi LFO is found under: MAX for Live Essentials->Max Midi Effect->Control Devices MIDI
