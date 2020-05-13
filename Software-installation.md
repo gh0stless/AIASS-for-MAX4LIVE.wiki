@@ -2,7 +2,7 @@ Download the AIASS software package from: [GitHub](https://github.com/gh0stless/
 The SIDBlaster is recognised by Windows as a “USB Serial Converter”.
 
 It may be recognized as a COMx device with ports (in Device Manager).
-Edit: Your Sidblaster have to be flashed correctly with the ftdi prog tool and the template from the SIDBlaster project in this case. The actual hardsid.dll don't accept incorrect flashed SIDBlaasters. 
+Edit: Your Sidblaster have to be flashed correctly with the ftdi prog tool and the template from the SIDBlaster project in this case. The actual hardsid.dll don't accept incorrect flashed SIDBlasters. 
 
 With older versions of Windows, installation of a driver by FTDI may be necessary, available at: [FTDI](http://www.ftdichip.com/Drivers/D2XX.htm)
 
