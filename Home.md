@@ -2,7 +2,6 @@
 ## Index
 * [Hardware installation](SIDBlaster-USB-Tic-Tac-design-hardware-installation)
 * Software installation
-* File paths 
 * AIASS Mono version
 * Mono Master section
 * Oscillator and envelope section
