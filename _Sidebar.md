@@ -1,2 +1,3 @@
 * [Home](home)
-* [Hardware installation](SIDBlaster-USB-Tic-Tac-design-hardware-installation)
+* [Hardware installation](hardware-installation)
+* [Software installation](software-installation)
