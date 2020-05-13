@@ -1,4 +1,3 @@
-# Thanks to:
 - Davey (The Phantom) for creating the SIDBlaster.
 - Wilfred Bos for tips and helping.
 - Stein Pedersen for assistance and the sidblaster.dll.
