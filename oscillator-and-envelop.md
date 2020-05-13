@@ -1,5 +1,3 @@
-## Oscillator and envelope section:
-
 There are 3 oscillators on a SID chip, each with its own ADSR envelope hardwired to the VCA (Voltage Controlled Amplifier), i.e. creating a volume envelope. The filter is not connected to an envelope on the SID chip by design. However, there are ways around this as described in the tips section.
 
 ### Osc Pitch
