@@ -1,4 +1,4 @@
-* [home](home)
+* [Index](home)
 * [Hardware installation](hardware-installation)
 * [Software installation](software-installation)
 * [AIASS MONO version](aiass-mono-version)
