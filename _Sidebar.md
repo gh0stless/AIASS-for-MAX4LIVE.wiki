@@ -1,3 +1,3 @@
 * Home
-* sweet
+* [Hardware installation](../Hardware-installation)
 * Home
