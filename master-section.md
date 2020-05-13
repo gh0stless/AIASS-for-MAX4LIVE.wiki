@@ -1,5 +1,3 @@
-## Mono Master section:
-
 - **Volume** = Master volume. To get the best possible signal to noise ratio, it is best to leave it a 15.
 
 - **Vel->Vol** = When activated velocity will control Master volume.
