@@ -8,4 +8,4 @@ There is:
 - [a setting range for aveform & noise](waveform-and-noise)
 - [and an area for the filter](filter-section)
 
-There is also a red LED on the top right, which indicates errors. If it flashes, you should check the Max console to see what is going on.
+There is also a **red LED** on the top right, which indicates errors. If it flashes, you should check the Max console to see what is going on.
