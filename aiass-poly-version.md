@@ -13,3 +13,7 @@ Incoming Midi notes are “rotated”. The first note triggers oscillator 1, the
 - **Link** = Links the controls for oscillator tuning, ADSR and Pulse Width, which is helpful when adjusting the sound for all oscillators at the same time. If unchecked, all controls are edited one by one.
 
 **Volume **, **Vel->Vol** , **Reset/Init** and the **Activity LEDs** have the same function as in the _**Mono version**_.
+
+- [an oscillator and envelop](oscillator-and-envelop)
+- [a setting range for aveform & noise](waveform-and-noise)
+- [and an area for the filter](filter-section)
