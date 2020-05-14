@@ -1,6 +1,22 @@
 ## Introduction
 
-This manual describes how to use the SIDBlaster-USB Tic Tac design. Of course you can also use the original design or your own. There is 100% compatibility.
+This manual describes how to use the SIDBlaster-USB Tic Tac design. Of course you can also use the original design or your own.
+
+SIDBlaster TicTac is based upon “SIDBlaster-USB“, and is 100% compatible with it.
+
+The following improvements were made:
+- Good value universal current supply 9V or 12V
+- Original C64-audio wiring
+- Optional connection facility for two Paddles.
+- Switchable filter capacitors
+- Switchable capacitors for Paddle
+- Precisely fitting printed circuit board for assembly into a TicTac candy box
+- Audio-In
+- Professional 6,3mm mono audio jack sockets
+- Cozy blue power LED
+- red TX/RX-LED (Rev.1.2:)
+- prepared for read access
+
 
 ### SID-chip installation
 ![](./images/image--001.jpg)
