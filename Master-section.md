@@ -10,5 +10,4 @@
     - _Legato_ - Notes are played Legato, i.e. the pitch "glides" between notes.
     - _Last step_ - Notes are retriggered every time a key is pressed, and if more than one key is held the previous note will be cut off.
 
-- **Activity LEDs** = Indicates notes on and off
-click with the mouse on this LED's also triggers an stops the voice/voises of the sid
+- **Activity LEDs** = Indicates notes on and off, in exact its indicates the trigger signals for the voices of the sid. Also clicking  with the mouse on this LEDs also triggers an stops the voice/voises of the sid.
