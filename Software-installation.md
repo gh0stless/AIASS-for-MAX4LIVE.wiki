@@ -25,6 +25,10 @@ Extract the content from the AIASS software package and copy the relevant files 
  - using the full version of Max/MSP:
  Copy the 64 Bit Version of the hardsid.dll to: C:\Program Files\Cycling '74\Max 8\
 
-###Load a device
-flashs in a period of 125ms when sid-object not found
-flashs in a period of 250ms when an fatal error from sid-object detected
+###Load a device in Live
+Insert like  an normal Max4Live device. AIASS supports multidevice, for example: if you have 3 SIDBlasters you can use 3 AIASS instances.
+
+### Error indication
+There is a red LED on the top right, which indicates errors. If it flashes, you should check the Max console to see what is going on.
+- flashs in a period of 125ms when sid-object not found
+- flashs in a period of 250ms when an fatal error from sid-object detected (no dll found, no SIDBlaster connected, etc.)
