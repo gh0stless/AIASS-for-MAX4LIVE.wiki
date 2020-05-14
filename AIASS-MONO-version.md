@@ -1,6 +1,6 @@
 ## Introduction
 
-![](./images/AIASS-MONO.jpg)
+![](./images/AIASS_MONO.jpg)
 
 The AIASS MONO is a monophonic synthesizer, the 3 voices of the SID are heard simultaneously.
 
