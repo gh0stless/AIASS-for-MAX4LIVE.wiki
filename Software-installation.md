@@ -24,3 +24,7 @@ Extract the content from the AIASS software package and copy the relevant files 
  - Copy the 64 Bit version of the hardsid.dll to: C:\Program Files\Ableton\Live 10\Resources\Max\
  - using the full version of Max/MSP:
  Copy the 64 Bit Version of the hardsid.dll to: C:\Program Files\Cycling '74\Max 8\
+
+###Load a device
+flashs in a period of 125ms when sid-object not found
+flashs in a period of 250ms when an fatal error from sid-object detected
