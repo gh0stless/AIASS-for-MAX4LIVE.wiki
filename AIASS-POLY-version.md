@@ -1,4 +1,4 @@
-## introduction
+## Introduction
 ![](./images/image--009.jpg)
 Since the SID-chip has three oscillators, it is possible to use it in Poly mode (Paraphonic to be exact, because all oscillators go through the same filter) and be able to play three simultaneous notes.
 
