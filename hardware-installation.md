@@ -1,11 +1,10 @@
-## introduction
+## Introduction
 
 This manual describes how to use the SIDBlaster-USB Tic Tac design. Of course you can also use the original design or your own. There is 100% compatibility.
 
 ### SID-chip installation
-
+![](./images/image--001.jpg)
 _SIDBlaster with an 8580 SID-chip correctly installed._
-
 
 #### Voltage Jumper settings on the SIDBlaster hardware
 * For the 6581 SID-chip - J1 must be open (12V). Place all jumpers on the left side (pins 1-2).
@@ -15,10 +14,11 @@ _SIDBlaster with an 8580 SID-chip correctly installed._
 
 Always use an anti static bracelet to avoid damaging the SID-chip and other electrical components when installing it in the SIDBlaster.
 
-Other jumpers on the hardware JP2 & JP3 (blue) are for switching the filter capacitors. JP4 & JP5 (green) are for the optional paddle capacitors.
-
-JP6 (White) From Rev. 1.2 and on. Experimental, connects USB shield to ground; you may try it to counteract interfering noise.
-
+### Other jumpers on the hardware
+- JP2 & JP3 (blue) are for switching the filter capacitors.
+- JP4 & JP5 (green) are for the optional paddle capacitors.
+- JP6 (White) From Rev. 1.2 and on. Experimental, connects USB shield to ground; you may try it to counteract interfering noise.
+![](./images/image--002.jpg)
 _Text on reverse side of SIDBlaster PCB with jumper settings._
 
 ### USB and audio connections

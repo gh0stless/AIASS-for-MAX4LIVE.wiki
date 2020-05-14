@@ -1,3 +1,5 @@
+![](./images/image--008.jpg)
+
 Filter activation buttons =The filter is activated for each oscillator separately (oscillator 1-3). You also have to select which filter type to use:
 - **LP** = Low Pass
 - **BP** = Band Pass

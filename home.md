@@ -1,4 +1,5 @@
 # Welcome to the AIASS for MAX4LIVE wiki!
+![](./images/image--000.jpg)
 * [Hardware installation](hardware-installation)
 * [Software installation](software-installation)
 * [AIASS MONO version](aiass-mono-version)
