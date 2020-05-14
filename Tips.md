@@ -1,5 +1,5 @@
 1. Add as many LFO’s as you want to SIDBlaster with Midi LFO’s.
-![](./images/image--011.jpg)
+    - ![](./images/image--011.jpg)
 Download MAX for Live Essentials from Ableton's webpage. After installing the package, the Midi LFO is found under: MAX for Live Essentials->Max Midi Effect->Control Devices MIDI
 Click “Map” on the LFO and then click on the parameter you would like to control. You can add as many LFO’s as you like.
 One classic example is to map the LFO to the Pulse Width of an oscillator and set the waveform to Pulse, in order to get some PWM.
