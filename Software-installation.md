@@ -35,8 +35,11 @@ Extract the content from the AIASS software package and copy the relevant files 
  - using the full version of Max/MSP:
  Copy the 64 Bit Version of the hardsid.dll to: C:\Program Files\Cycling '74\Max 8\
 
-### Load a device in Live
-Insert like  an normal Max4Live device. AIASS supports multidevice, for example: if you have 3 SIDBlasters you can use 3 AIASS instances.
+* copy "AIASS MONO.amxd" and "AIASS POLY.amxd" to (...)\User Library\Presets\Instruments\Max Instrument\
+* copy "AIASS POLY flow.amxd" to (...)\User Library\Presets\MIDI Effects\Max MIDI Effect
+
+### Load an AIASS device in Live
+Insert the devices like normal Max4Live devices. AIASS supports multidevice, for example: if you have 3 SIDBlasters you can use 3 AIASS instances.
 
 ### Error indication
 There is a red LED on the top right, which indicates errors. If it flashes, you should check the Max console to see what is going on.
