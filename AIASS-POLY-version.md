@@ -15,6 +15,7 @@ Incoming Midi notes are “rotated”. The first note triggers oscillator 1, the
 
 **Volume **, **Vel->Vol** , **Reset/Init** and the **Activity LEDs** have the same function as in the _**Mono version**_.
 
-- [an oscillator and envelop](oscillator-and-envelop)
-- [a setting range for aveform & noise](waveform-and-noise)
-- [and an area for the filter](filter-section)
+-see:
+    - [oscillator and envelop section](oscillator-and-envelop)
+    - [waveform, noise and special modes section](waveform-and-noise)
+    - [filter section](filter-section)
