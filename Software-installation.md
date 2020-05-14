@@ -25,7 +25,7 @@ Extract the content from the AIASS software package and copy the relevant files 
  - using the full version of Max/MSP:
  Copy the 64 Bit Version of the hardsid.dll to: C:\Program Files\Cycling '74\Max 8\
 
-###Load a device in Live
+### Load a device in Live
 Insert like  an normal Max4Live device. AIASS supports multidevice, for example: if you have 3 SIDBlasters you can use 3 AIASS instances.
 
 ### Error indication
