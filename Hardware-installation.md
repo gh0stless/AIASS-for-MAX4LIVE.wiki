@@ -2,7 +2,7 @@
 
 This manual describes how to use the SIDBlaster-USB Tic Tac design. Of course you can also use the original design or your own.
 
-![](./images/Sidblaster.jpg)
+![](./images/sidblaster.jpg)
 *SIDBlaster TicTac is based upon “SIDBlaster-USB“, and is 100% compatible with it.*
 
 The following improvements were made:
