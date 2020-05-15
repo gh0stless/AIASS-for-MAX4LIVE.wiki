@@ -42,6 +42,9 @@ Extract the content from the AIASS software package and copy the relevant files 
 Insert the devices like normal Max4Live devices. AIASS supports multidevice, for example: if you have 3 SIDBlasters you can use 3 AIASS instances.
 
 ### Error indication
+
+![](./images/Error.gif)
+
 There is a red LED on the top right, which indicates errors. If it flashes, you should check the Max console to see what is going on.
 - flashs in a period of 125ms when sid-object not found
 - flashs in a period of 250ms when an fatal error from sid-object detected (no dll found, no SIDBlaster connected, etc.)
