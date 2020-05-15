@@ -2,6 +2,8 @@
 
 ![](./images/AIASS_MONO.jpg)
 
+The AIASS for MAX4LIVE project is a set of max4live devices to control one or more SIDBlaster-USB as a synthesizer application.
+
 * [Hardware installation](hardware-installation)
 * [Software installation](software-installation)
 * [AIASS MONO version](aiass-mono-version)
