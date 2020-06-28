@@ -1,1 +1,1 @@
-LFO & ADSR
+4 LFOs and 1 ADSR that can be connected to the filter cutoff but also to Oscillator pitch would be the dream scenario if possible
