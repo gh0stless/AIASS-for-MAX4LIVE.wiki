@@ -16,6 +16,7 @@ The following improvements were made:
 - Professional 6,3mm mono audio jack sockets
 - Cozy blue power LED
 - red TX/RX-LED (Rev.1.2:)
+- white jumper to connect GND and shield (experimental)(Rev.1.2).
 - prepared for read access
 
 
